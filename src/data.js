@@ -14,7 +14,7 @@ export const profile = {
   intro:
     'I build fast, accessible web apps for large brands, from the React interface down to the APIs behind it.',
   location: 'Bengaluru, India',
-  photo: './src/public/assets/profile_img.jpg', // put your photo in public/images and set e.g. '/images/me.jpg'
+  photo: 'public/assets/profile_img.jpg', // put your photo in public/images and set e.g. '/images/me.jpg'
   mobile: '9789528043',
   email: 'venkat.tv.raja@gmail.com', // add your email, e.g. 'you@example.com'
   linkedin: 'https://www.linkedin.com/in/venkadesht2508', // add your LinkedIn URL
