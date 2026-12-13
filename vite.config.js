@@ -5,6 +5,6 @@ import react from '@vitejs/plugin-react';
 // set base to '/<repo>/'. For Vercel/Netlify keep '/'.
 export default defineConfig({
   plugins: [react()],
-  base: '/',
+  base: '/Portfolio-Website/',
   server: { watch: { usePolling: true } },
 });
